@@ -35,6 +35,7 @@ Bitte immer PhpUnconf2013 oder Php-Unconference-2013 als Prefix nutzen.
 ## Feature Branches do not work
 
 ## The dog ate my deployment
+[Slides](http://de.slideshare.net/denderello/the-dog-ate-my-deployment-php-uncoference-september-2013)
 
 ***
 
