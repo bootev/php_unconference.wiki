@@ -15,6 +15,8 @@ h2. Avoiding Burnout von David
 
 h2. Pragmatical REST von Toby
 
+Slides vom gleichen Talk auf der IPC: http://qafoo.com/talks/13_06_ipc_se_pragmatic_rest.pdf
+
 h2. Code Reviews, Vergiss Dein Ego von Frank
 
 h2. Provisioning mit Vagrant (Chef or Puppet)
