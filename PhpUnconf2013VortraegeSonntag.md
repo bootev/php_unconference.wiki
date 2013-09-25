@@ -10,7 +10,8 @@ Bitte immer PhpUnconf2013 oder Php-Unconference-2013 als Prefix nutzen.
 
 ## Sharding MySQL - 500.000 req/s von Ulf
 
-## DWASP Top 10
+## NSA Anti-Patterns
+ * [Slides](https://github.com/airbone42/nsa-anti-patterns/blob/master/2013-09-22%20PHP%20Unconference.pdf)
 
 ***
 
