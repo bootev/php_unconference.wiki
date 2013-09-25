@@ -31,6 +31,7 @@ Slides vom gleichen Talk auf der IPC: http://qafoo.com/talks/13_06_ipc_se_pragma
 ## Datenbank Performance von Susamnne
 
 ## Magento not State of the Art
+Spontaneous scribbles on the board: https://twitter.com/airbone42/status/381446898864766978/photo/1
 
 ## Mink, PHPUnit und PageObjects
 
