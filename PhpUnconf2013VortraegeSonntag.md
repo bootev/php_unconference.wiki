@@ -1,5 +1,5 @@
 Liste der Vorträge Sonntag
-
+Bitte immer PhpUnconf2013 oder Php-Unconference-2013 als Prefix nutzen.
 [[http://u.jimdo.com/www25/o/se94fa6cb4f91d737/img/ib816db626388e142/1379924962/orig/timetable-sonntag-der-php-unconference-2013.jpg]]
 
 ## Redis Einführung von Norman
