@@ -29,6 +29,8 @@ Bitte immer PhpUnconf2013 oder Php-Unconference-2013 als Prefix nutzen.
  * [Slides](https://speakerdeck.com/nesquick/next-level-devops)
 
 ## Git für Fortgeschr.
+ * (Slides)(http://de.slideshare.net/mayflowergmbh/git-fuer-fortgeschrittene)
+ * (Slides)(http://de.slideshare.net/segv/advanced-git)
 
 ## Feature Branches do not work
 
