@@ -10,6 +10,7 @@ Liste der Vorträge Samstag
 
 ## Avoiding Burnout von David
 
+Slides under https://github.com/dmanners/avoiding-burnout
 
 ***
 
