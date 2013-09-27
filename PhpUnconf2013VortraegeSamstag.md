@@ -6,6 +6,8 @@ Bitte immer PhpUnconf2013 oder Php-Unconference-2013 als Prefix nutzen.
 
 ## Versionskontrolle mit git-flow von Kai
 
+Slides unter https://github.com/kaikroker/presentation-git-flow
+
 ## Der Programmierer als Handwerker von Sebs
 
 ## Avoiding Burnout von David
