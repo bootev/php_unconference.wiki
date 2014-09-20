@@ -8,6 +8,13 @@ Von Julius Beckmann ([@h4cc](https://twitter.com/h4cc)).
 
 ***
 
+## Service Oriented Architecture for Robust and Scalable Systems
+[Slides @ slidr.io](http://slidr.io/nesQuick/service-oriented-architecture-for-robust-and-scalable-systems-2)
+
+Von [Ole Michaelis](http://codestars.eu/) ([@CodeStars](https://twitter.com/codestars))
+
+***
+
 ## Wir hatten ja nix
 
 [PDF](http://de.slideshare.net/eggertralf/wir-hatten-ja-nix) der Vortragsfolien
