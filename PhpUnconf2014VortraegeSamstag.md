@@ -29,3 +29,9 @@ Von [Ralf Eggert](http://www.ralfeggert.de/)
 [GitHub Repo](https://github.com/RalfEggert/phpughh-apigility)
 
 Von [Ralf Eggert](http://www.ralfeggert.de/) 
+
+## I do not want to work, I just want to live
+
+By David (no slides available so far).
+Open discussion about the topic after short introduction by David.
+So just [my notes](https://github.com/stevleibelt/notes/blob/master/conference/php_unconference/2014/140920_3_i_do_not_want_to_work_i_just_want_to_live.md).
