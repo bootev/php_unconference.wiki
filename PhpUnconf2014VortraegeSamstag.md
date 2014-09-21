@@ -35,3 +35,10 @@ Von [Ralf Eggert](http://www.ralfeggert.de/)
 By David (no slides available so far).
 Open discussion about the topic after short introduction by David.
 So just [my notes](https://github.com/stevleibelt/notes/blob/master/conference/php_unconference/2014/140920_3_i_do_not_want_to_work_i_just_want_to_live.md).
+
+## Agile, Lean und Kanban – Freunde oder Feinde?
+Eine kleine Einsortierung der Begriffe, Methoden und Techniken...
+
+Die englischen Slides sind [bei Slideshare](http://www.slideshare.net/MMahlberg/agilelean-and-kanban-friends-or-foes)
+
+Von [Michael Mahlberg](http://www.michaelmahlberg.de)
