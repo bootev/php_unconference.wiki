@@ -42,3 +42,9 @@ Eine kleine Einsortierung der Begriffe, Methoden und Techniken...
 Die englischen Slides sind [bei Slideshare](http://www.slideshare.net/MMahlberg/agilelean-and-kanban-friends-or-foes)
 
 Von [Michael Mahlberg](http://www.michaelmahlberg.de)
+
+## Components over controllers
+
+[Slides](https://speakerdeck.com/bastianhofmann/marrying-front-with-back-end-2)
+
+Von [Bastian Hofmann](http://twitter.com/BastianHofmann)
