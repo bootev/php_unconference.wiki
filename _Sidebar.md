@@ -1,4 +1,4 @@
-[Home](/bootev/php_unconference/wiki)
+[Wiki Home](/bootev/php_unconference/wiki)
 
 2015
 - [Vorträge Samstag](/bootev/php_unconference/wiki/PhpUnconf-2015-Vortraege-Samstag)
