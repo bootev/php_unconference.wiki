@@ -5,19 +5,19 @@ Welcome to the PHP Unconference wiki!
 Bitte immer *PhpUnconf2014* oder *Php-Unconference-2014* als Prefix nutzen.
 
 
-[PhpUnconf2014VortraegeSamstag](https://github.com/bootev/php_unconference/wiki/PhpUnconf2014VortraegeSamstag)
+[PhpUnconf2014VortraegeSamstag](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2014-Vortraege-Samstag)
 
-[PhpUnconf2014VortraegeSonntag](https://github.com/bootev/php_unconference/wiki/PhpUnconf2014VortraegeSonntag)
+[PhpUnconf2014VortraegeSonntag](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2014-Vortraege-Sonntag)
 
-[Links zu Bildern, Videos, etc.](https://github.com/bootev/php_unconference/wiki/Php-Unconference-2014-Bilder)
+[Links zu Bildern, Videos, etc.](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2014-Bilder)
 
 # PHP Unconference 2013
 
 Bitte immer *PhpUnconf2013* oder *Php-Unconference-2013* als Prefix nutzen.
 
 
-[PhpUnconf2013VortraegeSamstag](https://github.com/bootev/php_unconference/wiki/PhpUnconf2013VortraegeSamstag)
+[PhpUnconf2013VortraegeSamstag](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2013-Vortraege-Samstag)
 
-[PhpUnconf2013VortraegeSonntag](https://github.com/bootev/php_unconference/wiki/PhpUnconf2013VortraegeSonntag)
+[PhpUnconf2013VortraegeSonntag](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2013-Vortraege-Sonntag)
 
-[Links zu Bildern, Videos, etc.](https://github.com/bootev/php_unconference/wiki/Php-Unconference-2013-Bilder)
+[Links zu Bildern, Videos, etc.](https://github.com/bootev/php_unconference/wiki/PhpUnconf-2013-Bilder)
