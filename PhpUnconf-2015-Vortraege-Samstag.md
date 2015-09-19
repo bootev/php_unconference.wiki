@@ -10,3 +10,10 @@ Zunächst hat uns Ekke kurz in Anwendungsfälle von Baumstrukturen eingeführt u
 ## Architecture/Distributed Systems
 
 ## Dependency Management
+
+## PHPSpec a SpecBDD tool
+Speaker: ??
+- Unterschiede zwischen PHPUnit und PHPSpec wurden beleuchtet. Auch wenn beide Tools einen überschneidenen Funktionsumfang gibt, gibt es gute Gründe *beide* einzusetzen. Ein wichtiger Unterschied ist die Sichtweise: PHPUnit schaut eher auf die Funktion einer Klasse, während PHPSpec das Verhalten betrachtet.
+- PHPSpec lässt viele Lösungswege absichtlich nicht zu, um den Entwickler zu besserem Codestyle anzuhalten. "Wenn es in PHPSpec nicht geht, dann hat es seinen Grund. Vielleicht solltest Du es auf diese Weise nicht tun?"
+- Magic Funktions von PHPSpec erschweren die Autocompletion
+- Mocking ist mit Prophecy direkt in PHPSpec integriert.
