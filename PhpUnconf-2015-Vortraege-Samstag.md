@@ -6,7 +6,7 @@ Speaker: Ekkehard Dörre, Till Kubelke, Sönke Rümpler
 Zunächst hat uns Ekke kurz in Anwendungsfälle von Baumstrukturen eingeführt und warum wir uns darum gut und intuitiv bewegen können. Danach hat Till einen Überblick in die Implementierung des Java Content Repository in PHP (PHPCR) gegeben. JVC bietet eine Basis für die Ablage der Daten, die eigentlich jedes CMS benötigt. Sönke hat uns von konkreten Anwendungen von JVC ähnlicher Ablagestruktur in Rahmen von Jimdo gegeben. Große bekannte Player, die darauf aufbauen sind z.B. [Sulu](http://sulu.io/en) und [Neos](https://www.neos.io/).
 
 ## Get rid of crontabs
-Speaker: Marc
+Speaker: Marc Siebeneicher
 
 * History lesson
   * php cronjobs as http requests
@@ -20,7 +20,7 @@ Speaker: Marc
   * How trivago reached that target
   * The monitoring
 * How to manage >200 cronjobs from >100 developer
-  * manage cron jobs like a git repository (chapi)
+  * manage cron jobs like a git repository ([chapi](https://github.com/msiebeneicher/chapi))
 
 ## Architecture/Distributed Systems
 
