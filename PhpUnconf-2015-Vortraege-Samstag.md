@@ -35,3 +35,6 @@ Speaker: Erik
 * Vorstellung von Promises und Expectations anhand von Beispielen.
 * Tipp: Benutze @mixin zur Vervollständigung in deiner IDE und lege es in dein specification template
 * Tipp: Beachte den Übergang und Bedarf von Integrationstests 
+
+## Scrum Anwendungsfehler - ein Erfahrungsbericht
+Speaker: Tobias Ranft [Slides](http://de.slideshare.net/Tobinium/scrum-anwendungsfehler)
