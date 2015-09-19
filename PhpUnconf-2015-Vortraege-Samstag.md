@@ -22,6 +22,8 @@ Speaker: Marc Siebeneicher
 * How to manage >200 cronjobs from >100 developer
   * manage cron jobs like a git repository ([chapi](https://github.com/msiebeneicher/chapi))
 
+Slides: [slideshare](http://www.slideshare.net/secret/4OcIaSKWMupFAq)
+
 ## Architecture/Distributed Systems
 
 ## Dependency Management
