@@ -59,3 +59,13 @@ Talk based on [this](http://mjacobus.github.io/2015/04/17/using-vim-as-a-php-ide
 The presentation video is available [here](https://www.youtube.com/watch?v=2ME-aqoUpaU)
 
 You can get the speakers VIM configuration [here](https://github.com/mjacobus/.dotfiles);
+
+
+## Get to know CouchDB
+
+Speaker: [Julius Beckmann](https://github.com/h4cc)
+
+Slides: Kommen noch...
+
+CouchDB ist eine eher unbekannte und häufig unterschätze NoSQL Datenbank mit restfull HTTP API, die man trotzdem auf dem Schirm haben sollte wenn "Availability" und "Partition Tolerance" oder Replikation gefordert sind.
+
