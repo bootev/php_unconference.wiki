@@ -14,3 +14,7 @@ Aktuelles Thema Versorgung der Flüchtlingsunterkünfte. Die [Liste der Flüchtl
 ## Serverless (Web)Apps with AWS API Gateway and Lambda
 
 [Slides](https://slidr.io/s0enke/serverless-web-apps-with-aws-api-gateway-and-lambda#1)
+
+## Sand oder Öl im Getriebe
+
+Speaker: [Tobias Ranft](https://www.xing.com/profile/Tobias_Ranft)
