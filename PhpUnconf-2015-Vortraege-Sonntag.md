@@ -18,3 +18,5 @@ Aktuelles Thema Versorgung der Flüchtlingsunterkünfte. Die [Liste der Flüchtl
 ## Sand oder Öl im Getriebe
 
 Speaker: [Tobias Ranft](https://www.xing.com/profile/Tobias_Ranft)
+
+[Slides](http://de.slideshare.net/Tobinium/sand-oder-l-im-getriebe-52992406)
