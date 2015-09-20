@@ -13,6 +13,8 @@ Aktuelles Thema Versorgung der Flüchtlingsunterkünfte. Die [Liste der Flüchtl
 
 ## Serverless (Web)Apps with AWS API Gateway and Lambda
 
+Speaker: [Soenke Ruempler](https://www.xing.com/profile/Soenke_Ruempler)
+
 [Slides](https://slidr.io/s0enke/serverless-web-apps-with-aws-api-gateway-and-lambda#1)
 
 ## Sand oder Öl im Getriebe
