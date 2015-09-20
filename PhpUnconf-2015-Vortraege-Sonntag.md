@@ -10,3 +10,7 @@ Speaker: [Alexander Bernhardt](https://www.xing.com/profile/Alexander_Bernhardt)
 
 Freinfunk ist dezentral organisiert. Das bedeutet, dass sich die Rechtsprechung, Organisationsstrukturen und Technik lokal unterscheiden kann. Alexander berichtet über den Freifunk Hamburg. Kurzer Überblick über die Herkunft und Geschichte von Freifunk. [Freifunk Hamburg](https://hamburg.freifunk.net/) trifft sich im Attraktor und beim Chaos Computer Club. Jeder, der einen Internetanschluss hat, kann einen Uplink zur Verfügung stellen. Die aktuelle Flüchtlingskrise gibt dem Thema Freifunk einen moralischen Rückenweg. Aktuell gibt es recht viel Unterstützung. Freifunk hält den unzensierten Zugang zum Internet für ein Grundrecht.
 Aktuelles Thema Versorgung der Flüchtlingsunterkünfte. Die [Liste der Flüchtlingsunterkünfte in Hamburg](https://wiki.freifunk.net/Freifunk_Hamburg/Fl%C3%BCchtlinge#Liste_von_Unterk.C3.BCnften) ist wirklich beeindruckend. Freifunk mach Hands on => "Wer macht hat Recht." und versucht politische Verwicklung zu vermeiden. Die Deutsche Telekom verzögert/verhindert, mit ihrem aktuellen Verhalten, die Versorgung der Unterkünfte mit Internet. 
+
+## Serverless (Web)Apps with AWS API Gateway and Lambda
+
+[Slides](https://slidr.io/s0enke/serverless-web-apps-with-aws-api-gateway-and-lambda#1)
