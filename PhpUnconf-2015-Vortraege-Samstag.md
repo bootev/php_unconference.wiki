@@ -80,3 +80,10 @@ Speaker: [Anatol Belski](https://github.com/weltling)
 Slides: [http://www.slideshare.net/weltling/interoperable-php](http://www.slideshare.net/weltling/interoperable-php)
 
 The talk focuses on the PHP cross-platform compatibility. There are pure PHP details, as well as internal implementation details and explanations of some platform features. The goal is to give PHP developers a better sight into some low level happenings, which helps to handle awkward situations and to improve the PHP code.
+
+## DevOpsSecurity, Automatisierung von Sicherheitsprüfunge
+
+Speaker: [Timo Pagel](https://www.xing.com/profile/Timo_Pagel)
+
+[Slides](
+https://docs.google.com/presentation/d/1pUvTFZYCamO6AaJbK4GzgAMZNLdZohu5ZV8jOpGjSL4/edit?usp=sharing)
