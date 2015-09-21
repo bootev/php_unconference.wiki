@@ -1,8 +1,14 @@
 # PhpUnconf 2015 Vortraege Sonntag
 
-## Obama: Cyber Attacks are not Acceptable
-### Applied Attack and Defence
+## Obama: Cyber Attacks are not Acceptable, Applied Attack and Defence
+Speaker: [Timo Pagel](https://www.xing.com/profile/Timo_Pagel)
+
 Eine Zusammenfassung für PHP-Sicherheit existiert in dieser [Lektüre](http://files.timo-pagel.de/studium/php-sicherheit.pdf).
+
+Genutzte VMs:
+* OWASP PHP Security Project (PSeTS)
+* OWASP Broken Web Applications und hier insbesondere WackoPicko und bodgeit
+* [JuiceShop](https://github.com/bkimminich/juice-shop)
 
 ## Freifunk Hamburg
 
