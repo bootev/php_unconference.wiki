@@ -69,7 +69,7 @@ You can get the speakers VIM configuration [here](https://github.com/mjacobus/.d
 
 Speaker: [Julius Beckmann](https://github.com/h4cc)
 
-Slides: Kommen noch...
+Slides: [https://github.com/h4cc/get-to-know-couchdb-presentation](https://github.com/h4cc/get-to-know-couchdb-presentation)
 
 CouchDB ist eine eher unbekannte und häufig unterschätze NoSQL Datenbank mit restfull HTTP API, die man trotzdem auf dem Schirm haben sollte wenn "Availability" und "Partition Tolerance" oder Replikation gefordert sind.
 
