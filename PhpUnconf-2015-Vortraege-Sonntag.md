@@ -6,8 +6,8 @@ Speaker: [Timo Pagel](https://www.xing.com/profile/Timo_Pagel)
 Eine Zusammenfassung für PHP-Sicherheit existiert in dieser [Lektüre](http://files.timo-pagel.de/studium/php-sicherheit.pdf).
 
 Genutzte VMs:
-* OWASP PHP Security Project (PSeTS)
-* OWASP Broken Web Applications und hier insbesondere WackoPicko und bodgeit
+* [OWASP PHP Security Training Project (PSeTS)](https://www.owasp.org/index.php/OWASP_PHP_Security_Training_Project)
+* [OWASP Broken Web Applications Project](https://www.owasp.org/index.php/OWASP_Broken_Web_Applications_Project) und hier insbesondere WackoPicko und bodgeit
 * [JuiceShop](https://github.com/bkimminich/juice-shop)
 
 ## Freifunk Hamburg
