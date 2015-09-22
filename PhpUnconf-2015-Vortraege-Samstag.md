@@ -43,7 +43,7 @@ Speaker: [Tobias Ranft](https://www.xing.com/profile/Tobias_Ranft)
 
 [Slides](http://de.slideshare.net/Tobinium/scrum-anwendungsfehler)
 
-Tobias: [Hier](http://blog.crisp.se/2013/06/10/mattiasskarin/introducing-concepts) der versprochene Nachtrag einer Methode, die versucht, den Kern einer Idee bis zur Implementierung zu bewahren. [Concepts von Mattias Skarin](http://blog.crisp.se/2013/06/10/mattiasskarin/introducing-concepts)
+Tobias: [Hier](http://blog.crisp.se/2013/06/10/mattiasskarin/introducing-concepts) der versprochene Nachtrag einer Methode, die versucht, den Kern einer Idee bis zur Implementierung zu bewahren. [Concepts von Mattias Skarin](http://blog.crisp.se/2013/06/10/mattiasskarin/introducing-concepts) [Video](https://www.youtube.com/watch?v=88zPNkvhZa4)
 
 ## TDD - Hands On
 
