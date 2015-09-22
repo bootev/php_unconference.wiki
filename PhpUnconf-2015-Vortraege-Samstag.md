@@ -49,8 +49,10 @@ Tobias: [Hier](http://blog.crisp.se/2013/06/10/mattiasskarin/introducing-concept
 
 Speaker: [Marcelo Jacobus](https://github.com/mjacobus)
 
-We worked together in building a simple database in PHP. The produced code is [here](https://github.com/mjacobus/SimpleDb/tree/phpunconference).
+We worked together in building a simple database in PHP. The produced code is [here](https://github.com/mjacobus/SimpleDb/tree/phpunconference), and it is buggy!
 Why don't you give a try exposing the bug in a unit test, fix it and create a pull request? 
+
+The presentation video is [here](https://www.youtube.com/watch?v=kArYaVGkiu8)
 
 
 ## VIM as PHP IDE
