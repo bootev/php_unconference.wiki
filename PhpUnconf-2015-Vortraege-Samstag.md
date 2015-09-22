@@ -87,3 +87,11 @@ Speaker: [Timo Pagel](https://www.xing.com/profile/Timo_Pagel)
 
 [Slides](
 https://docs.google.com/presentation/d/1pUvTFZYCamO6AaJbK4GzgAMZNLdZohu5ZV8jOpGjSL4/edit?usp=sharing)
+
+## Technische Schulden abbauen
+
+Speaker: [Carola Lilienthal](https://twitter.com/cairolali)
+
+Slides: []()
+
+Die wenigsten Entwicklungsteams haben heute noch die Chance, ein komplett neues System from scratch zu entwickeln. Meistens stehen wir vor der Herausforderung, ein bestehendes über Jahre gewachsenes System zu warten und auszubauen. Damit das auf Dauer gelingen kann, brauchen wir eine qualitativ hochwertige und flexible Architektur mit möglichst wenig technischen Schulden. Sind die technischen Schulden gering, dann finden sich die Wartungsentwickler gut im System zurecht. Sie können schnell und einfach Bugs fixen und haben keine Probleme kostengünstig Erweiterungen zu machen. Wie kommen wir in dieses gelobte Land der Architekturen mit reduzierten Schulden?
